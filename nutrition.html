@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>营养成分对照表 - 美食推荐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        h1 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .nutrition-section {
+            margin-bottom: 40px;
+        }
+        
+        .nutrition-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e74c3c;
+        }
+        
+        .nutrition-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+        }
+        
+        .nutrition-table th, .nutrition-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        .nutrition-table th {
+            background-color: #f2f2f2;
+        }
+        
+        .nutrition-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .back-link {
+            display: inline-block;
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+        
+        .back-link:hover {
+            background-color: #555;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        .footer-links {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>营养成分对照表</h1>
+        <p>了解各种美食的营养成分</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="categories.html">美食分类</a></li>
+            <li><a href="nutrition.html">营养成分</a></li>
+            <li><a href="rankings.html">人气排行</a></li>
+            <li><a href="user.html">用户中心</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="nutrition-section">
+            <h2>营养成分对比表</h2>
+            <table class="nutrition-table">
+                <tr>
+                    <th>美食名称</th>
+                    <th>热量 (kcal)</th>
+                    <th>蛋白质 (g)</th>
+                    <th>脂肪 (g)</th>
+                    <th>碳水化合物 (g)</th>
+                </tr>
+                <tr>
+                    <td>红烧肉</td>
+                    <td>450</td>
+                    <td>25</td>
+                    <td>35</td>
+                    <td>10</td>
+                </tr>
+                <tr>
+                    <td>意大利面</td>
+                    <td>380</td>
+                    <td>15</td>
+                    <td>12</td>
+                    <td>55</td>
+                </tr>
+                <tr>
+                    <td>寿司</td>
+                    <td>300</td>
+                    <td>20</td>
+                    <td>8</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>烤鸭</td>
+                    <td>420</td>
+                    <td>30</td>
+                    <td>28</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td>牛排</td>
+                    <td>350</td>
+                    <td>28</td>
+                    <td>25</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>火锅</td>
+                    <td>320</td>
+                    <td>20</td>
+                    <td>18</td>
+                    <td>30</td>
+                </tr>
+            </table>
+            <a href="index.html" class="back-link">返回首页</a>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">首页</a>
+            <a href="categories.html">美食分类</a>
+            <a href="nutrition.html">营养成分</a>
+            <a href="rankings.html">人气排行</a>
+            <a href="user.html">用户中心</a>
+            <a href="https://www.baidu.com" target="_blank">百度</a>
+            <a href="https://www.google.com" target="_blank">Google</a>
+        </div>
+        <p>&copy; 2026 美食推荐网站. 保留所有权利.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美食分类 - 美食推荐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        h1 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .category-nav {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #f8f8f8;
+            border-radius: 8px;
+        }
+        
+        .category-nav h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .category-nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .category-nav li {
+            background-color: #fff;
+            padding: 8px 16px;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+        }
+        
+        .category-nav a {
+            text-decoration: none;
+            color: #333;
+        }
+        
+        .category-nav a:hover {
+            color: #e74c3c;
+        }
+        
+        .category-section {
+            margin-bottom: 40px;
+        }
+        
+        .category-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e74c3c;
+        }
+        
+        .food-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .food-item {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .food-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        
+        .food-item .content {
+            padding: 15px;
+        }
+        
+        .food-item h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .food-item p {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .food-item a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .food-item a:hover {
+            color: #e74c3c;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        .footer-links {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>美食分类</h1>
+        <p>探索各种美食类别</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="categories.html">美食分类</a></li>
+            <li><a href="nutrition.html">营养成分</a></li>
+            <li><a href="rankings.html">人气排行</a></li>
+            <li><a href="user.html">用户中心</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <div class="category-nav">
+            <h3>所有分类</h3>
+            <ul>
+                <li><a href="categories.html?category=all">全部</a></li>
+                <li><a href="categories.html?category=chinese">中式料理</a></li>
+                <li><a href="categories.html?category=western">西式料理</a></li>
+                <li><a href="categories.html?category=japanese">日式料理</a></li>
+                <li><a href="categories.html?category=korean">韩式料理</a></li>
+                <li><a href="categories.html?category=southeast">东南亚料理</a></li>
+                <li><a href="categories.html?category=dessert">甜点</a></li>
+                <li><a href="categories.html?category=drink">饮品</a></li>
+                <li><a href="categories.html?category=fastfood">快餐</a></li>
+            </ul>
+        </div>
+        
+        <div id="categoryContent">
+            <!-- 全部美食 -->
+            <section class="category-section" id="all-section">
+                <h2>全部美食</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <a href="food-detail.html?id=1">
+                            <img src="images/红烧肉.jpeg" alt="红烧肉">
+                            <div class="content">
+                                <h3>红烧肉</h3>
+                                <p>传统中式美食，肥而不腻，入口即化</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=4">
+                            <img src="images/烤鸭.jpg" alt="烤鸭">
+                            <div class="content">
+                                <h3>烤鸭</h3>
+                                <p>北京特色美食，皮脆肉嫩，香味四溢</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=6">
+                            <img src="images/火锅.png" alt="火锅">
+                            <div class="content">
+                                <h3>火锅</h3>
+                                <p>多人共享美食，食材丰富，汤底鲜美</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=5">
+                            <img src="images/牛排.jpg" alt="牛排">
+                            <div class="content">
+                                <h3>牛排</h3>
+                                <p>西式经典，肉质鲜嫩，口感丰富</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=2">
+                            <img src="images/意大利面.jpg" alt="意大利面">
+                            <div class="content">
+                                <h3>意大利面</h3>
+                                <p>经典意大利美食，口感丰富，酱汁浓郁</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=3">
+                            <img src="images/寿司.jpeg" alt="寿司">
+                            <div class="content">
+                                <h3>寿司</h3>
+                                <p>日本传统美食，新鲜食材，精致制作</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 中式料理 -->
+            <section class="category-section" id="chinese-section">
+                <h2>中式料理</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <a href="food-detail.html?id=1">
+                            <img src="images/红烧肉.jpeg" alt="红烧肉">
+                            <div class="content">
+                                <h3>红烧肉</h3>
+                                <p>传统中式美食，肥而不腻，入口即化</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=4">
+                            <img src="images/烤鸭.jpg" alt="烤鸭">
+                            <div class="content">
+                                <h3>烤鸭</h3>
+                                <p>北京特色美食，皮脆肉嫩，香味四溢</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=6">
+                            <img src="images/火锅.png" alt="火锅">
+                            <div class="content">
+                                <h3>火锅</h3>
+                                <p>多人共享美食，食材丰富，汤底鲜美</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 西式料理 -->
+            <section class="category-section" id="western-section">
+                <h2>西式料理</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <a href="food-detail.html?id=5">
+                            <img src="images/牛排.jpg" alt="牛排">
+                            <div class="content">
+                                <h3>牛排</h3>
+                                <p>西式经典，肉质鲜嫩，口感丰富</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <a href="food-detail.html?id=2">
+                            <img src="images/意大利面.jpg" alt="意大利面">
+                            <div class="content">
+                                <h3>意大利面</h3>
+                                <p>经典意大利美食，口感丰富，酱汁浓郁</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/披萨.jpeg" alt="披萨">
+                        <div class="content">
+                            <h3>披萨</h3>
+                            <p>意式传统美食，芝士浓郁， toppings丰富</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 日式料理 -->
+            <section class="category-section" id="japanese-section">
+                <h2>日式料理</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <a href="food-detail.html?id=3">
+                            <img src="images/寿司.jpeg" alt="寿司">
+                            <div class="content">
+                                <h3>寿司</h3>
+                                <p>日本传统美食，新鲜食材，精致制作</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/拉面.jpeg" alt="拉面">
+                        <div class="content">
+                            <h3>拉面</h3>
+                            <p>日本特色面食，汤底浓郁，面条劲道</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/天妇罗.jpeg" alt="天妇罗">
+                        <div class="content">
+                            <h3>天妇罗</h3>
+                            <p>日本传统油炸食品，外酥里嫩，口感极佳</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 韩式料理 -->
+            <section class="category-section" id="korean-section">
+                <h2>韩式料理</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <img src="images/韩式烤肉.jpeg" alt="韩式烤肉">
+                        <div class="content">
+                            <h3>韩式烤肉</h3>
+                            <p>韩国特色美食，肉质鲜嫩，搭配生菜食用</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/石锅拌饭.jpg" alt="石锅拌饭">
+                        <div class="content">
+                            <h3>石锅拌饭</h3>
+                            <p>韩国传统美食，米饭搭配各种蔬菜和肉类</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/泡菜.jpg" alt="泡菜">
+                        <div class="content">
+                            <h3>泡菜</h3>
+                            <p>韩国传统发酵食品，酸辣可口，营养丰富</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 东南亚料理 -->
+            <section class="category-section" id="southeast-section">
+                <h2>东南亚料理</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <img src="images/冬阴功汤.jpeg" alt="冬阴功汤">
+                        <div class="content">
+                            <h3>冬阴功汤</h3>
+                            <p>泰国特色汤品，酸辣可口，香气扑鼻</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/海南鸡饭.jpeg" alt="海南鸡饭">
+                        <div class="content">
+                            <h3>海南鸡饭</h3>
+                            <p>新加坡特色美食，鸡肉嫩滑，米饭香浓</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/越南春卷.jpeg" alt="越南春卷">
+                        <div class="content">
+                            <h3>越南春卷</h3>
+                            <p>越南传统美食，清爽可口，营养丰富</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 甜点 -->
+            <section class="category-section" id="dessert-section">
+                <h2>甜点</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <img src="images/蛋糕.jpg" alt="蛋糕">
+                        <div class="content">
+                            <h3>蛋糕</h3>
+                            <p>甜蜜美味，口感细腻，适合各种场合</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/冰激凌.jpeg" alt="冰淇淋">
+                        <div class="content">
+                            <h3>冰淇淋</h3>
+                            <p>清凉解暑，口味多样，老少皆宜</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/巧克力.png" alt="巧克力">
+                        <div class="content">
+                            <h3>巧克力</h3>
+                            <p>浓郁香甜，口感丝滑，是甜蜜的象征</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 饮品 -->
+            <section class="category-section" id="drink-section">
+                <h2>饮品</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <img src="images/咖啡.jpg" alt="咖啡">
+                        <div class="content">
+                            <h3>咖啡</h3>
+                            <p>世界流行饮品，香气浓郁，提神醒脑</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/茶.jpg" alt="茶">
+                        <div class="content">
+                            <h3>茶</h3>
+                            <p>传统饮品，清香怡人，有益健康</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/果汁.jpeg" alt="果汁">
+                        <div class="content">
+                            <h3>果汁</h3>
+                            <p>新鲜水果制成，营养丰富，口感清爽</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 快餐 -->
+            <section class="category-section" id="fastfood-section">
+                <h2>快餐</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <img src="images/汉堡.jpg" alt="汉堡">
+                        <div class="content">
+                            <h3>汉堡</h3>
+                            <p>西式快餐，方便快捷，味道美味</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/薯条.jpeg" alt="薯条">
+                        <div class="content">
+                            <h3>薯条</h3>
+                            <p>经典快餐食品，外酥里嫩，口感极佳</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <img src="images/炸鸡.jpg" alt="炸鸡">
+                        <div class="content">
+                            <h3>炸鸡</h3>
+                            <p>受欢迎的快餐食品，外酥里嫩，香味四溢</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">首页</a>
+            <a href="categories.html">美食分类</a>
+            <a href="nutrition.html">营养成分</a>
+            <a href="rankings.html">人气排行</a>
+            <a href="user.html">用户中心</a>
+            <a href="https://www.baidu.com" target="_blank">百度</a>
+            <a href="https://www.google.com" target="_blank">Google</a>
+        </div>
+        <p>&copy; 2026 美食推荐网站. 保留所有权利.</p>
+    </footer>
+    
+    <script>
+        // 获取URL参数
+        function getUrlParam(name) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(name);
+        }
+        
+        // 根据分类参数显示对应内容
+        const category = getUrlParam('category') || 'all';
+        
+        // 隐藏所有分类内容
+        document.querySelectorAll('.category-section').forEach(section => {
+            section.style.display = 'none';
+        });
+        
+        // 显示对应分类内容
+        const targetSection = document.getElementById(category + '-section');
+        if (targetSection) {
+            targetSection.style.display = 'block';
+        } else {
+            // 默认显示全部
+            document.getElementById('all-section').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

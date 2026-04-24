@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜品详情 - 美食推荐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        h1 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .food-detail {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .food-image {
+            flex: 1;
+        }
+        
+        .food-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .food-info {
+            flex: 1;
+        }
+        
+        .food-info h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .rating {
+            color: #f39c12;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .description {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: #666;
+        }
+        
+        .nutrition-info {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .nutrition-info h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .nutrition-info ul {
+            list-style: none;
+        }
+        
+        .nutrition-info li {
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .back-link {
+            display: inline-block;
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        
+        .back-link:hover {
+            background-color: #555;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        .footer-links {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>美食推荐</h1>
+        <p>发现最棒的美食体验</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="categories.html">美食分类</a></li>
+            <li><a href="nutrition.html">营养成分</a></li>
+            <li><a href="rankings.html">人气排行</a></li>
+            <li><a href="user.html">用户中心</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="food-detail">
+            <div class="food-image">
+                <img id="foodImage" src="D:\my_website\images\意大利面.jpg" alt="Golden crispy pasta piled on a plate served with a sauce in a fast food setting evoking hunger and satisfaction">
+            </div>
+            <div class="food-info">
+                <h2 id="foodName">意大利面</h2>
+                <div class="rating" id="foodRating">★★★★☆</div>
+                <div class="description" id="foodDescription">
+                    意大利面是意大利的传统美食，以 durum wheat 制成的面条为主要原料，搭配各种酱汁和配料。口感丰富，酱汁浓郁，是世界上最受欢迎的面食之一。
+                </div>
+                <div class="nutrition-info">
+                    <h3>营养成分</h3>
+                    <ul>
+                        <li><span>热量</span><span>450 kcal</span></li>
+                        <li><span>蛋白质</span><span>25 g</span></li>
+                        <li><span>脂肪</span><span>35 g</span></li>
+                        <li><span>碳水化合物</span><span>10 g</span></li>
+                    </ul>
+                </div>
+                <a href="index.html" class="back-link">返回首页</a>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">首页</a>
+            <a href="categories.html">美食分类</a>
+            <a href="nutrition.html">营养成分</a>
+            <a href="rankings.html">人气排行</a>
+            <a href="user.html">用户中心</a>
+            <a href="https://www.baidu.com" target="_blank">百度</a>
+            <a href="https://www.google.com" target="_blank">Google</a>
+        </div>
+        <p>&copy; 2026 美食推荐网站. 保留所有权利.</p>
+    </footer>
+    
+    <script>
+        // 获取URL参数
+        function getUrlParam(name) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(name);
+        }
+        
+        // 根据ID加载不同的菜品信息
+        const foodId = getUrlParam('id');
+        const foods = {
+            '1': {
+                name: '红烧肉',
+                image: 'images/红烧肉.jpeg',
+                rating: '★★★★★',
+                description: '红烧肉是中国传统名菜之一，以五花肉为主要原料，经过焯水、翻炒、炖煮等多道工序制作而成。成品色泽红亮，肥而不腻，入口即化，是一道深受大众喜爱的经典中式美食。'
+            },
+            '2': {
+                name: '意大利面',
+                image: 'images/意大利面.jpg',
+                rating: '★★★★☆',
+                description: '意大利面是意大利的传统美食，以 durum wheat 制成的面条为主要原料，搭配各种酱汁和配料。口感丰富，酱汁浓郁，是世界上最受欢迎的面食之一。'
+            },
+            '3': {
+                name: '寿司',
+                image: 'images/寿司.jpeg',
+                rating: '★★★★★',
+                description: '寿司是日本传统美食，以醋饭为基础，搭配新鲜的生鱼片、海鲜或其他配料。制作精细，注重食材的新鲜度和口感的平衡，是日本料理的代表之一。'
+            },
+            '4': {
+                name: '烤鸭',
+                image: 'images/烤鸭.jpg',
+                rating: '★★★★★',
+                description: '烤鸭是北京的特色美食，以北京填鸭为原料，经过宰杀、打气、烫皮、晾皮、烤制等多道工序制作而成。成品皮脆肉嫩，香味四溢，是中国名菜之一。'
+            },
+            '5': {
+                name: '牛排',
+                image: 'images/牛排.jpg',
+                rating: '★★★★☆',
+                description: '牛排是西式经典美食，以牛肉为主要原料，根据不同的部位和烹饪方式有不同的口感。肉质鲜嫩，口感丰富，是西餐中的重要菜品。'
+            },
+            '6': {
+                name: '火锅',
+                image: 'images/火锅.png',
+                rating: '★★★★★',
+                description: '火锅是中国传统的烹饪方式，以锅为工具，以汤底为基础，将各种食材放入锅中煮熟后食用。食材丰富，汤底鲜美，适合多人共享，是冬季的热门美食。'
+            }
+        };
+        
+        // 加载对应菜品信息
+        if (foodId && foods[foodId]) {
+            const food = foods[foodId];
+            document.getElementById('foodName').textContent = food.name;
+            document.getElementById('foodImage').src = food.image;
+            document.getElementById('foodImage').alt = food.name;
+            document.getElementById('foodRating').textContent = food.rating;
+            document.getElementById('foodDescription').textContent = food.description;
+        }
+    </script>
+</body>
+</html>

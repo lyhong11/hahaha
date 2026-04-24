@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人气美食排行榜 - 美食推荐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        h1 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .rankings-section {
+            margin-bottom: 40px;
+        }
+        
+        .rankings-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e74c3c;
+        }
+        
+        .rankings-list {
+            list-style: none;
+        }
+        
+        .ranking-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            margin-bottom: 15px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .ranking-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .ranking-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-right: 20px;
+            width: 50px;
+            text-align: center;
+        }
+        
+        .ranking-info {
+            flex: 1;
+        }
+        
+        .ranking-info h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .ranking-info p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .ranking-rating {
+            color: #f39c12;
+        }
+        
+        .ranking-image {
+            width: 120px;
+            height: 120px;
+            margin-left: 20px;
+        }
+        
+        .ranking-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+        
+        .back-link:hover {
+            background-color: #555;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        .footer-links {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>人气美食排行榜</h1>
+        <p>最受欢迎的美食排名</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="categories.html">美食分类</a></li>
+            <li><a href="nutrition.html">营养成分</a></li>
+            <li><a href="rankings.html">人气排行</a></li>
+            <li><a href="user.html">用户中心</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="rankings-section">
+            <h2>人气美食排行榜</h2>
+            <ol class="rankings-list">
+                <li class="ranking-item">
+                    <div class="ranking-number">1</div>
+                    <div class="ranking-info">
+                        <h3>红烧肉</h3>
+                        <p>传统中式经典，深受大众喜爱</p>
+                        <div class="ranking-rating">★★★★★</div>
+                    </div>
+                    <div class="ranking-image">
+                        <img src="https://via.placeholder.com/120x120?text=红烧肉" alt="红烧肉">
+                    </div>
+                </li>
+                <li class="ranking-item">
+                    <div class="ranking-number">2</div>
+                    <div class="ranking-info">
+                        <h3>寿司</h3>
+                        <p>新鲜美味，健康营养</p>
+                        <div class="ranking-rating">★★★★★</div>
+                    </div>
+                    <div class="ranking-image">
+                        <img src="https://via.placeholder.com/120x120?text=寿司" alt="寿司">
+                    </div>
+                </li>
+                <li class="ranking-item">
+                    <div class="ranking-number">3</div>
+                    <div class="ranking-info">
+                        <h3>烤鸭</h3>
+                        <p>北京特色，皮脆肉嫩</p>
+                        <div class="ranking-rating">★★★★★</div>
+                    </div>
+                    <div class="ranking-image">
+                        <img src="https://via.placeholder.com/120x120?text=烤鸭" alt="烤鸭">
+                    </div>
+                </li>
+                <li class="ranking-item">
+                    <div class="ranking-number">4</div>
+                    <div class="ranking-info">
+                        <h3>火锅</h3>
+                        <p>多人共享，氛围热烈</p>
+                        <div class="ranking-rating">★★★★★</div>
+                    </div>
+                    <div class="ranking-image">
+                        <img src="https://via.placeholder.com/120x120?text=火锅" alt="火锅">
+                    </div>
+                </li>
+                <li class="ranking-item">
+                    <div class="ranking-number">5</div>
+                    <div class="ranking-info">
+                        <h3>意大利面</h3>
+                        <p>口感丰富，酱汁浓郁</p>
+                        <div class="ranking-rating">★★★★☆</div>
+                    </div>
+                    <div class="ranking-image">
+                        <img src="https://via.placeholder.com/120x120?text=意大利面" alt="意大利面">
+                    </div>
+                </li>
+                <li class="ranking-item">
+                    <div class="ranking-number">6</div>
+                    <div class="ranking-info">
+                        <h3>牛排</h3>
+                        <p>肉质鲜嫩，营养丰富</p>
+                        <div class="ranking-rating">★★★★☆</div>
+                    </div>
+                    <div class="ranking-image">
+                        <img src="https://via.placeholder.com/120x120?text=牛排" alt="牛排">
+                    </div>
+                </li>
+            </ol>
+            <a href="index.html" class="back-link">返回首页</a>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">首页</a>
+            <a href="categories.html">美食分类</a>
+            <a href="nutrition.html">营养成分</a>
+            <a href="rankings.html">人气排行</a>
+            <a href="user.html">用户中心</a>
+            <a href="https://www.baidu.com" target="_blank">百度</a>
+            <a href="https://www.google.com" target="_blank">Google</a>
+        </div>
+        <p>&copy; 2026 美食推荐网站. 保留所有权利.</p>
+    </footer>
+</body>
+</html>
